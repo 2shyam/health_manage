@@ -63,6 +63,15 @@ if(isset($_POST["submit"])){
         background-color: darkorange;
     
        }
+       .button:hover{
+        background-color:darkred;
+       }
+       .registerdiv a{
+        color:black;
+        margin-left:5px;
+
+       }
+
     </style>
 </head>
 <body>
@@ -76,6 +85,7 @@ if(isset($_POST["submit"])){
                 <input type="text" name="phone" placeholder="Enter Your Phone Number" required>
                 <textarea name="address" placeholder="Enter Your Address Here"></textarea>
                 <input class="button" type="submit" name="submit" value="sign up">
+                <p>go for login<a href="login.php">LogIn</a> </p>
             </form>
         </div>
 </body>
